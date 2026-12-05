@@ -1,6 +1,6 @@
 {
  "_note": "scripts/fetch.mjs が公式サイトから自動で更新します。取得に失敗した項目は前回の値が残り、error に理由が入ります。",
- "updatedAt": "2026-12-05T12:52:00+09:00",
+ "updatedAt": "2026-12-05T21:39:00+09:00",
  "games": {
   "loto7": {
    "draws": [
@@ -959,7 +959,7 @@
      "complete": true
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
    "source": "みずほ銀行 当せん番号データ（CSV）"
   },
   "loto6": {
@@ -2161,7 +2161,7 @@
      "complete": true
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
    "source": "みずほ銀行 当せん番号データ（CSV）"
   },
   "big": {
@@ -2172,11 +2172,11 @@
     "salesEnd": "2026-12-08",
     "salesEndTime": "19:00",
     "resultDate": "2026-12-10",
-    "salesSoFar": 1400700,
+    "salesSoFar": 60997200,
     "carryoverIn": null,
     "firstPool": null,
-    "asOf": "2026-12-05T12:52:00+09:00",
-    "fetchedAt": "2026-12-05T12:52:00+09:00"
+    "asOf": "2026-12-05T21:39:00+09:00",
+    "fetchedAt": "2026-12-05T21:39:00+09:00"
    },
    "results": [
     {
@@ -5319,7 +5319,7 @@
      "carryoverOut": 4630203840
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
    "source": "スポーツくじオフィシャルサイト くじ結果"
   },
   "megabig": {
@@ -5330,11 +5330,11 @@
     "salesEnd": "2026-12-08",
     "salesEndTime": "19:00",
     "resultDate": "2026-12-10",
-    "salesSoFar": 1719300,
+    "salesSoFar": 41970600,
     "carryoverIn": null,
     "firstPool": null,
-    "asOf": "2026-12-05T12:52:00+09:00",
-    "fetchedAt": "2026-12-05T12:52:00+09:00"
+    "asOf": "2026-12-05T21:39:00+09:00",
+    "fetchedAt": "2026-12-05T21:39:00+09:00"
    },
    "results": [
     {
@@ -8477,7 +8477,7 @@
      "carryoverOut": 4408319985
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
    "source": "スポーツくじオフィシャルサイト くじ結果"
   },
   "big100": {
@@ -8488,11 +8488,11 @@
     "salesEnd": "2026-12-08",
     "salesEndTime": "19:00",
     "resultDate": "2026-12-10",
-    "salesSoFar": 564000,
+    "salesSoFar": 26331800,
     "carryoverIn": null,
     "firstPool": null,
-    "asOf": "2026-12-05T12:52:00+09:00",
-    "fetchedAt": "2026-12-05T12:52:00+09:00"
+    "asOf": "2026-12-05T21:39:00+09:00",
+    "fetchedAt": "2026-12-05T21:39:00+09:00"
    },
    "results": [
     {
@@ -11270,7 +11270,7 @@
      "carryoverOut": 0
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
    "source": "スポーツくじオフィシャルサイト くじ結果"
   },
   "big1000": {
@@ -11281,11 +11281,11 @@
     "salesEnd": "2026-12-08",
     "salesEndTime": "19:00",
     "resultDate": "2026-12-10",
-    "salesSoFar": 199600,
+    "salesSoFar": 11954200,
     "carryoverIn": null,
     "firstPool": null,
-    "asOf": "2026-12-05T12:52:00+09:00",
-    "fetchedAt": "2026-12-05T12:52:00+09:00"
+    "asOf": "2026-12-05T21:39:00+09:00",
+    "fetchedAt": "2026-12-05T21:39:00+09:00"
    },
    "results": [
     {
@@ -13698,7 +13698,7 @@
      "carryoverOut": 0
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
    "source": "スポーツくじオフィシャルサイト くじ結果"
   },
   "minibig": {
@@ -13709,11 +13709,11 @@
     "salesEnd": "2026-12-08",
     "salesEndTime": "19:00",
     "resultDate": "2026-12-10",
-    "salesSoFar": 166000,
+    "salesSoFar": 9076600,
     "carryoverIn": null,
     "firstPool": null,
-    "asOf": "2026-12-05T12:52:00+09:00",
-    "fetchedAt": "2026-12-05T12:52:00+09:00"
+    "asOf": "2026-12-05T21:39:00+09:00",
+    "fetchedAt": "2026-12-05T21:39:00+09:00"
    },
    "results": [
     {
@@ -15761,22 +15761,22 @@
      "carryoverOut": 0
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
    "source": "スポーツくじオフィシャルサイト くじ結果"
   },
   "dunk10": {
    "onSale": {
-    "round": 17,
-    "salesStart": "2026-11-28",
-    "salesStartTime": "13:30",
-    "salesEnd": "2026-12-05",
-    "salesEndTime": "14:25",
-    "resultDate": "2026-12-06",
-    "salesSoFar": 56935200,
-    "carryoverIn": 229052136,
-    "firstPool": 250402836,
-    "asOf": "2026-12-05T12:52:00+09:00",
-    "fetchedAt": "2026-12-05T12:52:00+09:00"
+    "round": 19,
+    "salesStart": "2026-12-05",
+    "salesStartTime": "14:25",
+    "salesEnd": "2026-12-12",
+    "salesEndTime": "14:55",
+    "resultDate": "2026-12-13",
+    "salesSoFar": 2679300,
+    "carryoverIn": null,
+    "firstPool": null,
+    "asOf": "2026-12-05T21:39:00+09:00",
+    "fetchedAt": "2026-12-05T21:39:00+09:00"
    },
    "results": [
     {
@@ -15818,22 +15818,20 @@
      "carryoverOut": 56746687
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
    "source": "スポーツくじオフィシャルサイト くじ結果"
   },
   "dunk6a": {
    "onSale": {
-    "round": 17,
-    "salesStart": "2026-11-28",
-    "salesStartTime": "13:55",
-    "salesEnd": "2026-12-05",
-    "salesEndTime": "13:55",
-    "resultDate": "2026-12-05",
-    "salesSoFar": 15085700,
-    "carryoverIn": 0,
-    "firstPool": 3771425,
-    "asOf": "2026-12-05T12:52:00+09:00",
-    "fetchedAt": "2026-12-05T12:52:00+09:00"
+    "round": 19,
+    "salesStart": "2026-12-09",
+    "salesStartTime": "18:25",
+    "salesEnd": "2026-12-12",
+    "salesEndTime": "12:55",
+    "resultDate": "2026-12-12",
+    "salesSoFar": null,
+    "asOf": null,
+    "fetchedAt": "2026-12-05T21:39:00+09:00"
    },
    "results": [
     {
@@ -15893,7 +15891,7 @@
      "carryoverOut": 0
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
    "source": "スポーツくじオフィシャルサイト くじ結果"
   },
   "dunk6b": {
@@ -15940,8 +15938,19 @@
      "carryoverOut": 0
     }
    ],
-   "fetchedAt": "2026-12-05T12:52:00+09:00",
-   "source": "スポーツくじオフィシャルサイト くじ結果"
+   "fetchedAt": "2026-12-05T21:39:00+09:00",
+   "source": "スポーツくじオフィシャルサイト くじ結果",
+   "nextSale": {
+    "round": 19,
+    "salesStart": "2026-12-09",
+    "salesStartTime": "18:55",
+    "salesEnd": "2026-12-13",
+    "salesEndTime": "13:25",
+    "resultDate": "2026-12-13",
+    "salesSoFar": null,
+    "asOf": null,
+    "fetchedAt": "2026-12-05T21:39:00+09:00"
+   }
   }
  },
  "backfill": {
@@ -15972,7 +15981,7 @@
  },
  "products": {
   "big": {
-   "at": "2026-12-05T12:52:00+09:00",
+   "at": "2026-12-05T21:39:00+09:00",
    "labels": [
     "BIG",
     "MEGA BIG",
@@ -15982,7 +15991,7 @@
    ]
   },
   "dunk": {
-   "at": "2026-12-05T12:52:00+09:00",
+   "at": "2026-12-05T21:39:00+09:00",
    "labels": [
     "DUNK10",
     "DUNK6-A",
