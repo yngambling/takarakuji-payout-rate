@@ -2,8 +2,8 @@
  "_note": "ページごとの内容のハッシュと、内容が最後に変わった日時（build.mjs が更新）。sitemap.xml の lastmod と、検索エンジンへの通知（scripts/indexnow.mjs）に使います。",
  "pages": {
   "index.html": {
-   "hash": "61cac361031c1788",
-   "changed": "2026-12-05T07:11+09:00"
+   "hash": "feefdc42d71dd9cf",
+   "changed": "2026-12-05T12:52+09:00"
   },
   "kuji/loto6.html": {
    "hash": "40610602a3ae4d7c",
@@ -46,24 +46,24 @@
    "changed": "2026-12-05T04:28+09:00"
   },
   "kuji/megabig.html": {
-   "hash": "a32756c5f389dc36",
-   "changed": "2026-12-05T04:28+09:00"
+   "hash": "87a9231a6b01d4df",
+   "changed": "2026-12-05T12:52+09:00"
   },
   "kuji/big.html": {
-   "hash": "d8db239e23b243fc",
-   "changed": "2026-12-05T04:28+09:00"
+   "hash": "3fb374e97792e0d4",
+   "changed": "2026-12-05T12:52+09:00"
   },
   "kuji/big100.html": {
-   "hash": "8e1eb37d14114de5",
-   "changed": "2026-12-05T04:28+09:00"
+   "hash": "5801d370025021d9",
+   "changed": "2026-12-05T12:52+09:00"
   },
   "kuji/big1000.html": {
-   "hash": "2d2b91757f45de85",
-   "changed": "2026-12-05T04:28+09:00"
+   "hash": "68a3cb0a53e1f164",
+   "changed": "2026-12-05T12:52+09:00"
   },
   "kuji/minibig.html": {
-   "hash": "0cd50be27c77daf1",
-   "changed": "2026-12-05T04:28+09:00"
+   "hash": "aa3f31da40fb8a72",
+   "changed": "2026-12-05T12:52+09:00"
   },
   "kuji/dunk10.html": {
    "hash": "e2f89b533f5cbd30",
