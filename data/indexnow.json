@@ -1,8 +1,8 @@
 {
  "_note": "検索エンジン（IndexNow）に知らせるページの記録（scripts/indexnow.mjs が毎日書く）。plannedAt より後に内容が変わったページを、次の日に送ります。",
- "lastRun": "2026-12-07",
- "plannedAt": "2026-12-07T07:09+09:00",
- "run": "47707813983",
+ "lastRun": "2026-12-08",
+ "plannedAt": "2026-12-08T09:08+09:00",
+ "run": "47950258140",
  "urls": [
   "https://takarakuji-kangen.com/",
   "https://takarakuji-kangen.com/kuji/loto6.html",
