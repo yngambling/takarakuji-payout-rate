@@ -2,84 +2,84 @@
  "_note": "ページごとの内容のハッシュと、内容が最後に変わった日時（build.mjs が更新）。sitemap.xml の lastmod と、検索エンジンへの通知（scripts/indexnow.mjs）に使います。",
  "pages": {
   "index.html": {
-   "hash": "fe8279f1164b7b35",
-   "changed": "2026-12-10T10:12+09:00"
+   "hash": "34157b04631dd8bf",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/loto6.html": {
-   "hash": "f3aea4712343d07e",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "f86745ce13c6ba4e",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/loto7.html": {
-   "hash": "8c39f05481273a9f",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "1a87b16d7a4c7d25",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/miniloto.html": {
-   "hash": "b06a680adbddd105",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "aeeecf487f608917",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/bingo5.html": {
-   "hash": "814c44cc93549d68",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "1740912b9f8586a0",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/numbers4.html": {
-   "hash": "d3a7cb7daee5ac7a",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "0d1348e1456ed15b",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/numbers3.html": {
-   "hash": "68701e1277c5d6ee",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "ec69e570966a38e1",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/halloween2026.html": {
-   "hash": "5e96703d8b63ce90",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "53560aa23de98ce9",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/halloweenmini2026.html": {
-   "hash": "a068dff686863430",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "4d268190f5fcb45d",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/nenmatsu2026.html": {
-   "hash": "2f56f5f3d65e368c",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "64a75c2e25bdc07c",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/nenmatsumini2026.html": {
-   "hash": "6c8eb38f5fd07a0d",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "073ec167cb08371c",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/megabig.html": {
-   "hash": "bd7754aea2179443",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "5cf73b6a56cca97e",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/big.html": {
-   "hash": "c13d12183413bf9e",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "021284becf826dd8",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/big100.html": {
-   "hash": "d562303725f6da4e",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "67d3ec9a25ea7852",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/big1000.html": {
-   "hash": "f867ebd5652a7d53",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "a66715d434c13dcf",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/minibig.html": {
-   "hash": "e9fee481415e547f",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "7f6716865a09837a",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/dunk10.html": {
-   "hash": "8db1aa2674971675",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "bd4d31b20d45d0c0",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/dunk6a.html": {
-   "hash": "79660b8ff6e5e821",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "dc0b16c918fb761d",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "kuji/dunk6b.html": {
-   "hash": "a40ffbdb4550e01d",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "757ff365acd9268a",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "point.html": {
-   "hash": "37e1f163455fbcd8",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "e901bd2ef181bf08",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "ichiran.html": {
    "hash": "450f59030a51440a",
@@ -94,8 +94,8 @@
    "changed": "2026-10-24T11:21+09:00"
   },
   "suii.html": {
-   "hash": "eedbcec17ed3c223",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "537c54a4b6caec0c",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "about.html": {
    "hash": "5210b1585e2ddd2c",
@@ -110,32 +110,32 @@
    "changed": "2026-10-24T11:21+09:00"
   },
   "guide/kangenritsu.html": {
-   "hash": "c8fa9ed2326963d1",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "7a30a1247727f7d3",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "guide/kakuritsu.html": {
-   "hash": "85717d013f6e5bff",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "bec745c8ff4887d0",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "guide/zeikin.html": {
-   "hash": "f2fc6a0462bde713",
-   "changed": "2026-12-08T23:56+09:00"
+   "hash": "c670c388c08d03d6",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "guide/uketori.html": {
-   "hash": "8e9d613248a8fcee",
-   "changed": "2026-12-08T23:56+09:00"
+   "hash": "6279f7e198809f0d",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "guide/net.html": {
-   "hash": "1f2f4a4ed3aef261",
-   "changed": "2026-12-08T23:56+09:00"
+   "hash": "c3fe3ede8de0b182",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "guide/dunk.html": {
-   "hash": "aad84f68f1cc0202",
-   "changed": "2026-12-10T02:24+09:00"
+   "hash": "8551e4d774908330",
+   "changed": "2026-12-10T12:41+09:00"
   },
   "guide/quickone.html": {
-   "hash": "0789b968381924b7",
-   "changed": "2026-12-08T23:56+09:00"
+   "hash": "382ed5a010b1e07a",
+   "changed": "2026-12-10T12:41+09:00"
   }
  }
 }
