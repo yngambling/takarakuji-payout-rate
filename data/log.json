@@ -45,6 +45,15 @@
   "carryover": 0
  },
  {
+  "key": "loto6-2162",
+  "date": "2026-12-10",
+  "game": "loto6",
+  "round": 2162,
+  "firstWinners": 1,
+  "firstPrize": 600000000,
+  "carryover": 170944688
+ },
+ {
   "key": "loto6-2161",
   "date": "2026-12-07",
   "game": "loto6",
