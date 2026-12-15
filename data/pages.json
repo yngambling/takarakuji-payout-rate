@@ -2,8 +2,8 @@
  "_note": "ページごとの内容のハッシュと、内容が最後に変わった日時（build.mjs が更新）。sitemap.xml の lastmod と、検索エンジンへの通知（scripts/indexnow.mjs）に使います。",
  "pages": {
   "index.html": {
-   "hash": "4a843f8394e872d2",
-   "changed": "2026-12-15T17:04+09:00"
+   "hash": "873bebdb771b556b",
+   "changed": "2026-12-15T19:20+09:00"
   },
   "kuji/loto6.html": {
    "hash": "dbaf6e62cee513c3",
@@ -14,20 +14,20 @@
    "changed": "2026-12-15T05:04+09:00"
   },
   "kuji/miniloto.html": {
-   "hash": "15e70b00b5d8dff1",
-   "changed": "2026-12-15T05:04+09:00"
+   "hash": "a2623b37345027c1",
+   "changed": "2026-12-15T19:20+09:00"
   },
   "kuji/bingo5.html": {
    "hash": "4cb496b1dfedcc64",
    "changed": "2026-12-15T05:04+09:00"
   },
   "kuji/numbers4.html": {
-   "hash": "e0b92ab81b1e0084",
-   "changed": "2026-12-15T05:04+09:00"
+   "hash": "e7dd550a804fb3ff",
+   "changed": "2026-12-15T19:20+09:00"
   },
   "kuji/numbers3.html": {
-   "hash": "0a5446f9a9e04638",
-   "changed": "2026-12-15T05:04+09:00"
+   "hash": "5a0da6549619501b",
+   "changed": "2026-12-15T19:20+09:00"
   },
   "kuji/halloween2026.html": {
    "hash": "bc1e6e5a8532a560",
