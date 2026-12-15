@@ -2,8 +2,8 @@
  "_note": "ページごとの内容のハッシュと、内容が最後に変わった日時（build.mjs が更新）。sitemap.xml の lastmod と、検索エンジンへの通知（scripts/indexnow.mjs）に使います。",
  "pages": {
   "index.html": {
-   "hash": "873bebdb771b556b",
-   "changed": "2026-12-15T19:20+09:00"
+   "hash": "8ed601876c67ab6b",
+   "changed": "2026-12-15T20:42+09:00"
   },
   "kuji/loto6.html": {
    "hash": "dbaf6e62cee513c3",
