@@ -2,12 +2,12 @@
  "_note": "ページごとの内容のハッシュと、内容が最後に変わった日時（build.mjs が更新）。sitemap.xml の lastmod と、検索エンジンへの通知（scripts/indexnow.mjs）に使います。",
  "pages": {
   "index.html": {
-   "hash": "b802346631ff481b",
-   "changed": "2026-12-17T11:52+09:00"
+   "hash": "0630c7249a29a32e",
+   "changed": "2026-12-17T19:36+09:00"
   },
   "kuji/loto6.html": {
-   "hash": "9eea3c6c560ccbb1",
-   "changed": "2026-12-17T05:03+09:00"
+   "hash": "973e7f9009971123",
+   "changed": "2026-12-17T19:36+09:00"
   },
   "kuji/loto7.html": {
    "hash": "766fe93e5065139d",
@@ -22,12 +22,12 @@
    "changed": "2026-12-17T05:03+09:00"
   },
   "kuji/numbers4.html": {
-   "hash": "75786866c25fae7d",
-   "changed": "2026-12-17T05:03+09:00"
+   "hash": "eb343c2b9e89a551",
+   "changed": "2026-12-17T19:36+09:00"
   },
   "kuji/numbers3.html": {
-   "hash": "9d7760270ab32c92",
-   "changed": "2026-12-17T05:03+09:00"
+   "hash": "aae35349636bb8c0",
+   "changed": "2026-12-17T19:36+09:00"
   },
   "kuji/halloween2026.html": {
    "hash": "e9cb2b1cf7e4d855",
@@ -86,16 +86,16 @@
    "changed": "2026-11-17T07:36+09:00"
   },
   "keisan.html": {
-   "hash": "1213e5cdf63b77cd",
-   "changed": "2026-12-17T05:03+09:00"
+   "hash": "fe69835d74c866fb",
+   "changed": "2026-12-17T19:36+09:00"
   },
   "kaikata.html": {
    "hash": "0510b6d61eda183b",
    "changed": "2026-10-24T11:21+09:00"
   },
   "suii.html": {
-   "hash": "6b4607f0b7df216c",
-   "changed": "2026-12-17T05:03+09:00"
+   "hash": "c1642ceb0d8d7818",
+   "changed": "2026-12-17T19:36+09:00"
   },
   "about.html": {
    "hash": "5210b1585e2ddd2c",
@@ -114,8 +114,8 @@
    "changed": "2026-12-17T05:03+09:00"
   },
   "guide/kakuritsu.html": {
-   "hash": "043ff7ea43d59b7e",
-   "changed": "2026-12-17T05:03+09:00"
+   "hash": "1e417f8269e3418c",
+   "changed": "2026-12-17T19:36+09:00"
   },
   "guide/zeikin.html": {
    "hash": "769385023aca9f5e",
