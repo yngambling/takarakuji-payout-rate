@@ -1,5 +1,50 @@
 [
  {
+  "key": "big-1684",
+  "date": "2026-12-28",
+  "game": "big",
+  "round": 1684,
+  "firstWinners": 2,
+  "firstPrize": 600000000,
+  "carryover": 5011998780
+ },
+ {
+  "key": "megabig-1684",
+  "date": "2026-12-28",
+  "game": "megabig",
+  "round": 1684,
+  "firstWinners": 0,
+  "firstPrize": 0,
+  "carryover": 11728824075
+ },
+ {
+  "key": "big100-1684",
+  "date": "2026-12-28",
+  "game": "big100",
+  "round": 1684,
+  "firstWinners": 0,
+  "firstPrize": 0,
+  "carryover": 513146948
+ },
+ {
+  "key": "big1000-1684",
+  "date": "2026-12-28",
+  "game": "big1000",
+  "round": 1684,
+  "firstWinners": 4,
+  "firstPrize": 10894560,
+  "carryover": 0
+ },
+ {
+  "key": "minibig-1684",
+  "date": "2026-12-28",
+  "game": "minibig",
+  "round": 1684,
+  "firstWinners": 35,
+  "firstPrize": 817020,
+  "carryover": 0
+ },
+ {
   "key": "loto7-709",
   "date": "2026-12-25",
   "game": "loto7",
