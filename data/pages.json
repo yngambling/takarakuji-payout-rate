@@ -2,8 +2,8 @@
  "_note": "ページごとの内容のハッシュと、内容が最後に変わった日時（build.mjs が更新）。sitemap.xml の lastmod と、検索エンジンへの通知（scripts/indexnow.mjs）に使います。",
  "pages": {
   "index.html": {
-   "hash": "9e3af72d541a1c77",
-   "changed": "2026-12-29T13:26+09:00"
+   "hash": "2bf9a32039fa023a",
+   "changed": "2026-12-29T20:44+09:00"
   },
   "kuji/loto6.html": {
    "hash": "c1a3259f91c0aad6",
@@ -14,20 +14,20 @@
    "changed": "2026-12-29T06:15+09:00"
   },
   "kuji/miniloto.html": {
-   "hash": "0fd90c81c8ff3f84",
-   "changed": "2026-12-29T06:15+09:00"
+   "hash": "00e28afbcd0a9fcf",
+   "changed": "2026-12-29T20:44+09:00"
   },
   "kuji/bingo5.html": {
    "hash": "5164816c32d02142",
    "changed": "2026-12-29T06:15+09:00"
   },
   "kuji/numbers4.html": {
-   "hash": "afada3c6a133a60d",
-   "changed": "2026-12-29T06:15+09:00"
+   "hash": "b843c53148f6673b",
+   "changed": "2026-12-29T20:44+09:00"
   },
   "kuji/numbers3.html": {
-   "hash": "117b3109085999bf",
-   "changed": "2026-12-29T06:15+09:00"
+   "hash": "b2328ba2df41c40a",
+   "changed": "2026-12-29T20:44+09:00"
   },
   "kuji/halloween2026.html": {
    "hash": "0011f423b1477d5a",
@@ -46,24 +46,24 @@
    "changed": "2026-12-29T06:15+09:00"
   },
   "kuji/megabig.html": {
-   "hash": "040180638a47d25b",
-   "changed": "2026-12-29T06:15+09:00"
+   "hash": "634f0ea393b05f26",
+   "changed": "2026-12-29T20:44+09:00"
   },
   "kuji/big.html": {
-   "hash": "8cc5d23be3e3abf2",
-   "changed": "2026-12-29T06:15+09:00"
+   "hash": "99265f7cc68be9ef",
+   "changed": "2026-12-29T20:44+09:00"
   },
   "kuji/big100.html": {
-   "hash": "d6da1192733272d1",
-   "changed": "2026-12-29T06:15+09:00"
+   "hash": "23c43e1ad8e455f9",
+   "changed": "2026-12-29T20:44+09:00"
   },
   "kuji/big1000.html": {
-   "hash": "5b7a31e8ee1b22db",
-   "changed": "2026-12-29T06:15+09:00"
+   "hash": "ce3b455c4c4af6e2",
+   "changed": "2026-12-29T20:44+09:00"
   },
   "kuji/minibig.html": {
-   "hash": "ed2bf0de929ceeb8",
-   "changed": "2026-12-29T06:15+09:00"
+   "hash": "41f088b6550a48fe",
+   "changed": "2026-12-29T20:44+09:00"
   },
   "kuji/dunk10.html": {
    "hash": "1caa07ff358d2f5f",
