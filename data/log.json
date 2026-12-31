@@ -1,5 +1,50 @@
 [
  {
+  "key": "big-1685",
+  "date": "2026-12-31",
+  "game": "big",
+  "round": 1685,
+  "firstWinners": 0,
+  "firstPrize": 0,
+  "carryover": 5227650900
+ },
+ {
+  "key": "megabig-1685",
+  "date": "2026-12-31",
+  "game": "megabig",
+  "round": 1685,
+  "firstWinners": 0,
+  "firstPrize": 0,
+  "carryover": 11883639015
+ },
+ {
+  "key": "big100-1685",
+  "date": "2026-12-31",
+  "game": "big100",
+  "round": 1685,
+  "firstWinners": 0,
+  "firstPrize": 0,
+  "carryover": 608494458
+ },
+ {
+  "key": "big1000-1685",
+  "date": "2026-12-31",
+  "game": "big1000",
+  "round": 1685,
+  "firstWinners": 3,
+  "firstPrize": 11207640,
+  "carryover": 0
+ },
+ {
+  "key": "minibig-1685",
+  "date": "2026-12-31",
+  "game": "minibig",
+  "round": 1685,
+  "firstWinners": 22,
+  "firstPrize": 1025440,
+  "carryover": 0
+ },
+ {
   "key": "big-1684",
   "date": "2026-12-28",
   "game": "big",
